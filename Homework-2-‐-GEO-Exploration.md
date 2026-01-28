@@ -41,7 +41,7 @@ dbGetQuery(con, sql)
 3. There are 8 samples used in the study and the associated data is RNA-seq with provided counts per million files.
 4. Within the 8 samples 5 correspond to control and 3 are the siSF3B1 positive group.
 
-
+### GSE166530
 ```{r}
 sql <- paste(
   "SELECT DISTINCT gse.gse, gse.overall_design, gse.type, gsm.type, gse.title, gse.summary, gsm.title, gsm.gpl, gsm.source_name_ch1, gsm.characteristics_ch1, gse.supplementary_file",
@@ -56,7 +56,7 @@ dbGetQuery(con, sql)
 3. There are 10 samples included in the study. Each sample has associated RNA-seq data.
 4. The 10 samples are composed of an equal split of 5 control and 5 positive for COVID-19.
 
-
+### GSE162183
 ```{r}
 sql <- paste(
   "SELECT DISTINCT gse.gse, gse.overall_design, gse.type, gsm.type, gse.title, gse.summary, gsm.title, gsm.gpl, gsm.source_name_ch1, gsm.characteristics_ch1, gse.supplementary_file",
@@ -71,7 +71,7 @@ dbGetQuery(con, sql)
 3. There are 6 samples where each sample undergoes 10 replicates of scRNA-seq.
 4. The samples are half control and half positive with 3 corresponding to either group. Each has associated single cell RNA sequencing data with provided the provided gene expression matrices.
 
-
+### GSE186458
 ```{r}
 sql <- paste(
   "SELECT DISTINCT gse.gse, gse.overall_design, gse.type, gsm.type, gse.title, gse.summary, gsm.title, gsm.gpl, gsm.source_name_ch1, gsm.characteristics_ch1, gse.supplementary_file",
@@ -87,6 +87,7 @@ dbGetQuery(con, sql)
 3. There are 253 samples in this study with bed files containing the methylation signal provided per sample.
 4. There is not a distinction between control and disease in this study, only in tissue-region as samples are collected throughout the body for example aorta and lung tissues.
 
+### GSE264108
 ```{r}
 sql <- paste(
   "SELECT DISTINCT gse.gse, gse.overall_design, gse.type, gsm.type, gse.title, gse.summary, gsm.title, gsm.gpl, gsm.source_name_ch1, gsm.characteristics_ch1, gse.supplementary_file",
