@@ -26,7 +26,7 @@ library(RSQLite)
 con <- dbConnect(SQLite(), 'GEOmetadb.sqlite')
 ```
 
-###GSE201427
+### GSE201427
 ```{r}
 sql <- paste(
   "SELECT DISTINCT gse.gse, gse.overall_design, gse.type, gsm.type, gse.title, gse.summary, gsm.title, gsm.gpl, gsm.source_name_ch1, gsm.characteristics_ch1, gse.supplementary_file",
