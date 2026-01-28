@@ -1,6 +1,5 @@
 ---
-title: "completed_exercises"
-output: html_document
+Exercise Answers
 ---
 
 ```{r}
@@ -26,15 +25,6 @@ library(DBI)
 library(RSQLite)
 con <- dbConnect(SQLite(), 'GEOmetadb.sqlite')
 ```
-GSE IDs: “GSE201427”,“GSE166530”,“GSE162183”,“GSE186458”
-
-Questions per GSE
-
-What type of data is it? Describe it. (platform technology; e.g., high-throughput sequencing, array)
-What disease or model is it using? (infer from series title/summary/platform organism)
-How many samples are there? What type of data is associated with the record?
-How many control and how many disease?
-**Can you find out any information about the GEO dataset - GSE264108. Why or Why not?
 
 
 ```{r}
