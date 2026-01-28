@@ -110,3 +110,8 @@ The GEO data set GSE264108 has no information present as the dataset is not curr
 
 
 ## Notes
+The different types of information within GEO database is categorized into different tables depending on the information they offer. The gpl table IDs for the listed GEO IDs exceed the provided gpl identifier numbers.
+
+The join command allows for joining two tables at a time based on a specified identifier that is present in both. Here, it can be used to join a table to a identifier mapping table then join this result to the mapped identifier's table.
+
+Working with bookdown and markdown has been useful and after exploring the bookdown package website I realized lots of the programming books I have read have been made with it! Additionally, I want to review how to configure Github pages to make my bookdown files standalone for coherent organization throughout the course.
