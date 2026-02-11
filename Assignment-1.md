@@ -7,3 +7,4 @@ GSE: GSE199242
 A1 Rmd:https://github.com/bcb420-2026/Hugo_Hudson/blob/main/A1_HudsonHugo.Rmd Html: https://github.com/bcb420-2026/Hugo_Hudson/blob/main/A1_HudsonHugo.html
 
 #### Dataset Change
+Whilst I was processing my original dataset I had selected, I ran into an issue with the gene mapping. Specifically, the genes were not in ensembl and were in an incomplete HGNC symbol set, where only genes beginning with the letter A or a numerical value were included. This severely reduced the extent of my downstream analysis, so I changed dataset to get a full set of genes.
