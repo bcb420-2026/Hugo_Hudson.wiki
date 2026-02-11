@@ -2,6 +2,6 @@
 Since I want to follow the guideline for a human dataset, I want to restrict the samples by organism type which is in the GSM table. This means that GSE and GSM need to be joined. Then I also want to filter for those related to Neuroscience studies, which I did through specifying '%Brain%' in the GSE title. Through looking at GSE title, I curated a list of GSE identifiers that I am interested in pursuing. After filtering for GSE identifiers that have been submitted within the last 10 years as well as containing at least 3 control and 3 intervention samples, I selected GSE110716.
 
 ## Data set selection, clean and scoring
-
-GSE:
-Rmd:
+Publication: https://pmc.ncbi.nlm.nih.gov/articles/PMC9393922/
+GSE: GSE199242
+A1 Rmd:https://github.com/bcb420-2026/Hugo_Hudson/blob/main/A1_HudsonHugo.Rmd Html: https://github.com/bcb420-2026/Hugo_Hudson/blob/main/A1_HudsonHugo.html
