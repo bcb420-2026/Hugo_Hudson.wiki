@@ -10,7 +10,7 @@ Yes, it was published in Alzheimer's & Dementia The journal of the Alzheimer's a
 3. Is this annotation set updated regularly or is it a static source? \
 It is updated regularly for the newest version of ensemble identifiers, beyond that it is updated irregularly based on when new multi-omic (genomic, proteomic or multi) evidence is experimentally acquired.
 
-4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found) \
 The data is from the cohorts within AMP-AD: \
 MayoRNAseq (https://repo-prod.prod.sagebase.org/repo/v1/doi/locate?portalId=1001&id=%7B%22__type%22%3A%22STUDY%22%2C%22Study%22%3A%22syn5550404%22%7D&type=PORTAL_RESOURCE), \
  MSBB (https://repo-prod.prod.sagebase.org/repo/v1/doi/locate?portalId=1001&id=%7B%22__type%22%3A%22STUDY%22%2C%22Study%22%3A%22syn3159438%22%7D&type=PORTAL_RESOURCE) \
