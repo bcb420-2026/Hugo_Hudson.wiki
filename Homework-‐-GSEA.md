@@ -12,6 +12,10 @@ c. What is the top gene associated with this geneset. \
 The top gene is COL5A1 with a rank metric score of 31.178.
 \
 For Immunoreactive: \
+The top gene set is MITOCHONDRIAL TRANSLATION%GOBP%GO:0032543.
 a. What is its pvalue, ES, NES and FDR associated with it. \
+It has a p-value of 0.0, an enrichment (ES) score of -0.73 and NES of -2.58 as well as an FDR of 0.0.
 b. How many genes in its leading edge? \
+There are 66 genes in the leading edge.
 c. What is the top gene associated with this geneset. \
+
