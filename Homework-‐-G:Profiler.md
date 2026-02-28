@@ -1,4 +1,5 @@
-1. What is the top term returned in each data source?
+1. What is the top term returned in each data source? \
+The top term for each of the three data sources differed slightly. For GO biological process the lowest adjusted p-value term (top term) is immune system process and for Reactome it is immune system which is consistent. Although when looking at WikiPathways the top term is allograft rejection.
 
 2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
 
