@@ -8,9 +8,9 @@ For GO:BP the immune system process term has 2871 genes in this geneset, where 4
 3. How many genes from our query are found in the above genesets?
 Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results? \
 \
-The genesets overlap for GO:BP, Reactome, and WikiPathways are 292, 220 and 32. If we restrict the geneset size of a term to between 5 and 200 it will definitely change the results. Since we have the GO:BP and Reactome returning query term overlap exceeding 200 the terms will have to change to meet this criteria. Now GO:BP has top term antigen processing and presentation, whereas Reactome has Immunoregularoty interactions between a Lymphoid and a non-Lymphoid cell. As expected WikiPathways was the only top term to remain consistent after this constraint.
+The genesets overlap for GO:BP, Reactome, and WikiPathways are 292, 220 and 32. If we restrict the geneset size of a term to between 5 and 200 it will definitely change the results. Since we have the GO:BP and Reactome returning query term overlap exceeding 200 the terms will have to change to meet this criteria. Now GO:BP has top term antigen processing and presentation, whereas Reactome has Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell. As expected WikiPathways was the only top term to remain consistent after this constraint.
 4. Which of the 4 ovarian cancer expression subtypes do you think this list represents? \
 \
-
+Most likely the immunoreactive expression subtype due to the presence of top terms denoting immune system processes. With the geneset restriction the term Immunoregularoty interactions between a Lymphoid and a non-Lymphoid cell appears which is highly suggestive of this subtype as there is a biological emphasis on the immune cells having upregulated interactions with other cell types. In this case it could be the cells from the ovarian cancer tumor.
 
 Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
