@@ -1,6 +1,6 @@
 1. Explain the reasons for using each of the above parameters. \
 \
-The maximum and minimum gene set sizes were specified to first ensure that there is a level of granularity in the identified term as the more genes incorporated the more broad or overarching the term / process label will be. As for the minimum, it is set to 15 to stop a label being retrieved by accidental false positives from the data, so it requires 15 genes to be considered valid signal in this analysis. Gene permutations were set to 2000 as recommended by Bioinformatics Canada to reinitialize the model to get accurate results from approaching the correct model as sample number increases. \
+The maximum and minimum gene set sizes were specified to first ensure that there is a level of granularity in the identified term as the more genes incorporated the more broad or overarching the term / process label will be. As for the minimum, it is set to 15 to stop a label being retrieved by accidental false positives from the data, so it requires 15 genes to be considered valid signal in this analysis. Gene permutations were set to 2000 as recommended by Bioinformatics Canada to reinitialize the model to get accurate results from approaching the correct model as sample number increases. 
 
 2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: \
 \
