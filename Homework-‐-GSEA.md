@@ -18,4 +18,5 @@ It has a p-value of 0.0, an enrichment (ES) score of -0.73 and NES of -2.58 as w
 b. How many genes in its leading edge? \
 There are 66 genes in the leading edge.
 c. What is the top gene associated with this geneset. \
+The top gene for this set is MRPL14 which is the highest enrichment score and lowest rank metric score out of all genes in the set with 0.0036 (ES) and -10.273 (RMS). 
 
