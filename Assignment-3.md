@@ -1,1 +1,2 @@
-Link to presentation: [https://drive.google.com/file/d/1Ommg8n1g_rafYBudN3jLlLjvMTxw3Jr_/view?usp=sharing A3_HudsonHugo] <br>
+Link to presentation:  <br>
+[A3_HudsonHugo .pdf](https://github.com/user-attachments/files/26472231/A3_HudsonHugo.1.pdf)
